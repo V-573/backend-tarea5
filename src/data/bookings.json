@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "clientName": "Carlos Mendoza",
+    "clientEmail": "carlos@gmail.com",
+    "date": "2026-08-15",
+    "time": "14:00",
+    "status": "pending",
+    "services": [
+      {
+        "service": 6,
+        "quantity": 1
+      },
+      {
+        "service": 1,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "clientName": "juanito alimaña",
+    "clientEmail": "juanito@example.com",
+    "date": "2026-07-25",
+    "time": "16:30",
+    "status": "pendiente",
+    "services": []
+  }
+]
