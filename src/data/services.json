@@ -1,38 +1,20 @@
 [
   {
-    "id": 1,
-    "name": "Limpieza Dental Básica",
-    "description": "Limpieza con ultrasonido y pulido",
-    "duration": 45,
-    "price": 50000,
-    "category": "odontologia",
-    "available": true
-  },
-  {
-    "id": 5,
-    "name": "Consulta General",
-    "description": "Visita de diagnostico",
-    "duration": 60,
-    "price": 130000,
-    "category": "cuerpo, mente y espiritu",
-    "available": true
-  },
-  {
-    "id": 6,
-    "name": "servicio premiun6",
+    "id": 11,
+    "name": "servicio premiun11",
     "description": "preventivo",
-    "duration": 180,
-    "price": 1300000,
-    "category": "cuerpo, mente y espiritu",
+    "duration": 144,
+    "price": 10000,
+    "category": "cuerpo, mente, espiritu",
     "available": true
   },
   {
-    "id": 7,
-    "name": "servicio premiun77",
-    "description": "preventivo77",
-    "duration": 180,
-    "price": 1300000,
-    "category": "cuerpo, mente y espiritu",
+    "id": 12,
+    "name": "servicio preventivo",
+    "description": "preventivo",
+    "duration": 144,
+    "price": 4000,
+    "category": "cuerpo, mente, espiritu",
     "available": true
   }
 ]

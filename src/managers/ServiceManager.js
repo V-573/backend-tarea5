@@ -22,83 +22,64 @@ export class ServiceManager {
   }
 
   // 1. getServices() -> Devuelve todos los servicios
-  async getServices() {
-    return await this._readFile();
-  }
+  // async getServices() {
+  //   return await this._readFile();
+  // }
 
   // 2. getServiceById(id) -> Devuelve el servicio o lanza un error
-  async getServiceById(id) {
-    const services = await this._readFile();
-    const service = services.find(s => s.id === id);
+  // async getServiceById(id) {
+  //   const services = await this._readFile();
+  //   const service = services.find(s => s.id === id);
   
-    if (!service) {
-      throw new Error(`El servicio con ID ${id} no existe.`);
-    }
-    return service;
-  }
+  //   if (!service) {
+  //     throw new Error(`El servicio con ID ${id} no existe.`);
+  //   }
+  //   return service;
+  // }
 
 
   // filtrar por nombre
-// Filtrar servicios por nombre (coincidencia parcial e insensible a mayúsculas/minúsculas)
-async getServicesByName(name) {
-  const services = await this._readFile();
+
+
+// async getServicesByCategory(category) {
+//   const services = await this._readFile();
  
-  // Convertimos el parámetro de búsqueda a minúsculas
-  const queryName = name.toLowerCase();
+//   // Convertimos el parámetro de búsqueda a minúsculas
+//   const queryCategory = category.toLowerCase();
+//   console.log("lo que agarra de queryCategory", queryCategory)
 
-  // Filtramos todos los servicios que CONTENGAN esa parte del nombre
-  const filteredServices = services.filter(s => 
-    s.name.toLowerCase().includes(queryName)
-  );
+//   // Filtramos todos los servicios que CONTENGAN esa parte del nombre
+//   const filteredServices = services.filter(s => 
+//     s.category.toLowerCase().includes(queryCategory)
+//   );
 
-  // En las búsquedas por filtro, es mejor retornar una lista vacía si no hay resultados,
-  // pero si prefieres manejar el error, puedes dejar la validación:
-  if (filteredServices.length === 0) {
-    throw new Error(`No se encontraron servicios que coincidan con: ${name}`);
-  }
+//   // En las búsquedas por filtro, es mejor retornar una lista vacía si no hay resultados,
+//   // pero si prefieres manejar el error, puedes dejar la validación:
+//   if (filteredServices.length === 0) {
+//     throw new Error(`No se encontraron servicios que coincidan con la categoria: ${category}`);
+//   }
 
-  return filteredServices;
-}
-
-async getServicesByCategory(category) {
-  const services = await this._readFile();
- 
-  // Convertimos el parámetro de búsqueda a minúsculas
-  const queryCategory = category.toLowerCase();
-  console.log("lo que agarra de queryCategory", queryCategory)
-
-  // Filtramos todos los servicios que CONTENGAN esa parte del nombre
-  const filteredServices = services.filter(s => 
-    s.category.toLowerCase().includes(queryCategory)
-  );
-
-  // En las búsquedas por filtro, es mejor retornar una lista vacía si no hay resultados,
-  // pero si prefieres manejar el error, puedes dejar la validación:
-  if (filteredServices.length === 0) {
-    throw new Error(`No se encontraron servicios que coincidan con la categoria: ${category}`);
-  }
-
-  return filteredServices;
-}
+//   return filteredServices;
+// }
 
 
  // filtrar por nombre
 // Filtrar servicios 
-async getServicesByAvailable (availableStatus) {
+// async getServicesByAvailable (availableStatus) {
 
-  const services = await this._readFile();
+//   const services = await this._readFile();
 
-  // Filtramos todos los servicios available
-  const filteredAvailable = services.filter(s => 
-    s.available === availableStatus);
+//   // Filtramos todos los servicios available
+//   const filteredAvailable = services.filter(s => 
+//     s.available === availableStatus);
 
 
-  if (filteredAvailable.length === 0) {
-    throw new Error(`No se encontraron servicios disponibles`);
-  }
+//   if (filteredAvailable.length === 0) {
+//     throw new Error(`No se encontraron servicios disponibles`);
+//   }
 
-  return filteredAvailable;
-}
+//   return filteredAvailable;
+// }
 
 
 
@@ -137,6 +118,8 @@ async getServicesByAvailable (availableStatus) {
     return newService;
   }
 
+
+  
   // 4. updateService(id, updatedData) -> Actualiza el servicio sin alterar el ID
   async updateService(id, updatedData) {
     const services = await this._readFile();

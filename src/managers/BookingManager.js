@@ -70,6 +70,8 @@ export class BookingManager {
 
   // Agregar un servicio a una reserva existente
   async addServiceToBooking(bookingId, serviceId) {
+
+
     const bookings = await this._readFile();
     const bookingIndex = bookings.findIndex(b => b.id === bookingId);
 
@@ -78,6 +80,8 @@ export class BookingManager {
     }
 
     const booking = bookings[bookingIndex];
+
+    
 
     // Buscamos si el servicio ya está registrado en esta reserva
     const serviceIndex = booking.services.findIndex(s => s.service === serviceId);
